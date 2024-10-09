@@ -1,4 +1,2 @@
-- [메인 페이지]
-  - [하위 페이지 1]
-  - [하위 페이지 2]
-    - [하위 페이지 2-1]
+- Study
+  - [K8s](https://github.com/mercu/blog/blob/master/docs/study/k8s.md)
